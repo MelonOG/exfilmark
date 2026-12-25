@@ -22,12 +22,14 @@ main:focus{outline:0;box-shadow:none}
 
 .bar{position:sticky;top:0;z-index:5;height:var(--bar);padding:0 40px 0 var(--edge);display:flex;align-items:center;justify-content:space-between;background:var(--steel);border-bottom:1px solid var(--seam)}
 .brand{display:flex;gap:10px;align-items:center;font-size:1.35rem;font-weight:700;text-decoration:none}
-.bar nav{display:flex;align-items:center;gap:28px}
+/* Links sit at the centre of the page itself, whatever the widths of the logo and button */
+.bar .brand{position:relative;z-index:1}
+.bar nav{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:28px}
 .bar nav a{text-decoration:none;padding:6px 0}
 .way{color:var(--soft);border-bottom:3px solid transparent;transition:color .15s,border-color .15s}
 .way:hover{color:var(--text)}
 .way[aria-current]{color:var(--text);border-color:var(--orange)}
-.bar .get{background:var(--orange);color:var(--ink);font-weight:700;padding:7px 18px;border-radius:4px}
+.bar .get{position:absolute;right:40px;background:var(--orange);color:var(--ink);font-weight:700;padding:7px 18px;border-radius:4px}
 .get:hover,.btn:hover{background:#f08e44}
 
 .btn{display:inline-block;background:var(--orange);color:var(--ink);font-size:1.3rem;font-weight:700;text-decoration:none;padding:.85em 1.5em;border-radius:4px;transition:background .15s}
@@ -162,7 +164,7 @@ dialog img{width:100%;min-width:900px}
 
   :root{--edge:20px;--bar:56px;--map:36svh}
   html{scroll-padding-top:calc(var(--bar) + var(--map) + 16px)}
-  .bar{padding-right:20px}
+  .bar .get{right:20px}
   .way{display:none}
   .raid{display:block}
   .hero{min-height:0;padding:44px 20px 40px}
