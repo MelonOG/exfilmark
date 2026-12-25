@@ -8,6 +8,18 @@ for (const e of ['pageswap', 'pagereveal']) addEventListener(e, ({ viewTransitio
 
 onReducedMotion((calm) => signal(calm ? 'reduced' : 'ready'));
 
+// ---- header menus: CSS opens them on hover and Tab. Here, Escape closes them and a first tap opens instead of following the link.
+$$('.group').forEach((g) => {
+  $('.way', g).addEventListener('click', (e) => { if (e.pointerType === 'touch' && g.classList.toggle('open')) e.preventDefault(); });
+  for (const e of ['pointerleave', 'focusout']) g.addEventListener(e, () => g.classList.remove('shut'));
+});
+addEventListener('click', (e) => $$('.group.open').forEach((g) => g.contains(e.target) || g.classList.remove('open')));
+addEventListener('keydown', (e) => e.key === 'Escape' && $$('.group').forEach((g) => {
+  g.classList.remove('open');
+  if (g.contains(document.activeElement)) $('.way', g).focus();
+  if (g.matches(':hover, :focus-within')) g.classList.add('shut');
+}));
+
 // ---- price tags on the main page: they appear once when you reach them, then the button is yours
 const loot = $('.loot');
 if (loot) {
