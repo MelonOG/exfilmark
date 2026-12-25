@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Price the loot | Exfilmark for Escape from Tarkov</title>
+<meta name="description" content="Press one key in Escape from Tarkov and Exfilmark puts a price tag on every item it can read on screen.">
+<meta property="og:title" content="Price the loot | Exfilmark">
+<meta property="og:description" content="Press one key in Escape from Tarkov and Exfilmark puts a price tag on every item it can read on screen.">
+<meta property="og:image" content="https://melonog.github.io/exfilmark/img/share.png">
+<meta property="og:url" content="https://melonog.github.io/exfilmark/item-prices.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d2227">
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
+<style>@view-transition{navigation:auto}</style>
+<link rel="stylesheet" href="kit/kit.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="common.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="index.html"><img src="img/mark.svg" alt="" width="28" height="33">Exfilmark</a>
+  <nav aria-label="Page"><a class="way" href="index.html#before">Before the raid</a><a class="way" href="index.html#during" aria-current="true">In the raid</a><a class="way" href="index.html#after">After the raid</a><a class="get" href="index.html#download">Download</a></nav>
+</header>
+<nav aria-label="Features"><ol class="trail"><li class=past><a href="briefing.html"><i></i><span>Pick the raid</span></a></li><li class=past><a href="raid-planner.html"><i></i><span>Plan the route</span></a></li><li class=past><a href="gear-builder.html"><i></i><span>Build the kit</span></a></li><li class=past><a href="find-your-way.html"><i></i><span>Find your way out</span></a></li><li><a href="item-prices.html" aria-current="page"><i><svg viewBox="-16 -16 32 32" aria-hidden="true"><path d="M-9-13 14 0-9 13-4 0Z"/></svg></i><span>Price the loot</span></a></li><li><a href="quest-tracking.html"><i></i><span>See what's next</span></a></li><li class="exit"><a href="index.html#download"><b>EXIT</b></a></li></ol></nav>
+<main id="main" tabindex="-1">
+<section class="top"><h1>Price the loot</h1><p class="lead">One key puts a price tag on the items in your stash or inventory. The colour shows the value per slot, so you can see what to keep.</p><figure class="choose"><fieldset hidden><legend>Tag style</legend><label><input type="radio" name="pick" value="img/tags-full.webp" data-alt="Tags with the price, price per slot and who buys it" checked>Full</label><label><input type="radio" name="pick" value="img/tags-price.webp" data-alt="Tags with only the price">Price only</label><label><input type="radio" name="pick" value="img/tags-dot.webp" data-alt="A coloured dot on each item">Dot</label></fieldset><img src="img/tags-full.webp" width="2000" height="1083" alt="Tags with the price, price per slot and who buys it" fetchpriority="high"></figure><p class="fine">Example inventory, with prices from 25 December 2026.</p></section>
+<section class="row"><h2>Two keys to remember</h2><div><p><kbd>Ctrl+Alt+V</kbd> prices everything on screen and adds up the total.</p><p><kbd>Ctrl+Alt+O</kbd> prices the item under your cursor. Hover until the game shows its name first. This is the more reliable of the two, because it reads the item's full name.</p><p>Closing the inventory with Tab hides the tags. You can change every key in the settings.</p></div></section><section class="row"><h2>It knows your quests</h2><div><p>If one of your open quests needs an item, its tag says so, and whether it has to be found in raid.</p><p>The Items and Hideout page has the full list: everything your quests and hideout upgrades still need, and how many you've collected.</p></div></section><section class="row know"><div><h2>Good to know</h2><ul><li><b>Make them yours.</b> Choose the size, the colours and the price steps where the colour changes. The settings show a live preview.</li><li><b>Flea or trader.</b> The tag names who pays more. Prices refresh every 30 minutes, and right away when you ask.</li><li><b>Price alerts.</b> Pick an item and a price, and get a notice over the game when it's reached.</li><li><b>Private.</b> The screen is only read when you press the key. It happens on your PC, and the picture isn't saved or sent.</li><li><b>Not always certain.</b> Small text can be misread. A ? or ≈ marks an uncertain match.</li><li><b>Screen mode.</b> The game has to run in Borderless or Windowed mode for anything to show over it.</li></ul></div></section>
+<section class="onward" aria-label="Where to next"><div><a class="next" href="quest-tracking.html">See what's next</a><a class="btn" data-dl href="https://github.com/MelonOG/exfilmark/releases/latest">Download for Windows</a></div></section>
+</main>
+<footer>
+  <p>Game data and pictures: <a href="https://tarkov.dev">tarkov.dev</a>. Maps: <a href="https://github.com/the-hideout/tarkov-dev-svg-maps">tarkov.dev SVG maps</a> by Shebuka and contributors, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>, with routes and markers added and shared under the same license. <a href="index.html#credits">All credits</a></p>
+  <p>Escape from Tarkov and its images belong to Battlestate Games. Exfilmark is a free fan project and isn't affiliated with or endorsed by them.</p>
+</footer>
+</body>
+</html>

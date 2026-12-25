@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exfilmark, a companion overlay for Escape from Tarkov</title>
+<meta name="description" content="Free Windows overlay for Escape from Tarkov: raid planner, live map, quest tracking, gear builder and item prices.">
+<meta property="og:title" content="Exfilmark">
+<meta property="og:description" content="Plan the raid. Find the exit. A free companion overlay for Escape from Tarkov.">
+<meta property="og:image" content="https://melonog.github.io/exfilmark/img/share.png">
+<meta property="og:url" content="https://melonog.github.io/exfilmark/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d2227">
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="img/map.webp" fetchpriority="high">
+<style>@view-transition{navigation:auto}</style>
+<link rel="stylesheet" href="kit/kit.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="#main"><img src="img/mark.svg" alt="" width="28" height="33">Exfilmark</a>
+  <nav aria-label="Page">
+    <a class="way" href="#before">Before the raid</a>
+    <a class="way" href="#during">In the raid</a>
+    <a class="way" href="#after">After the raid</a>
+    <a class="get" href="#download">Download</a>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+<div class="raid">
+  <section class="hero" data-cam="537 495 1" data-at="0.05">
+    <h1><span>Plan the raid.</span> <span>Find the exit.</span></h1>
+    <p class="lead">Exfilmark is a free companion overlay for Escape from Tarkov. It turns your open quests into a route, shows where you are and prices your loot.</p>
+    <a class="btn" data-dl href="https://github.com/MelonOG/exfilmark/releases/latest">Download for Windows</a>
+    <p class="fine" data-ver>Free, no account needed</p>
+  </section>
+
+  <div class="field">
+    <img src="img/map.webp" width="2148" height="1981" alt="Map of Reserve with a planned route: five numbered stops from the spawn to the Cliff Descent exit" fetchpriority="high">
+    <svg viewBox="0 0 1074 990" aria-hidden="true">
+      <path class="case" d="M707 213 689 486 657 550 427 717 337 612 381 439 541 874"/>
+      <path class="plan" d="M707 213 689 486 657 550 427 717 337 612 381 439 541 874"/>
+      <path class="done"/>
+      <g class="pin" transform="translate(707 213)"><circle r="16"/><text y="6">1</text></g>
+      <g class="pin" transform="translate(689 486)"><circle r="16"/><text y="6">2</text></g>
+      <g class="pin" transform="translate(427 717)"><circle r="16"/><text y="6">3</text></g>
+      <g class="pin" transform="translate(337 612)"><circle r="16"/><text y="6">4</text></g>
+      <g class="pin" transform="translate(381 439)"><circle r="16"/><text y="6">5</text></g>
+      <g class="out" transform="translate(541 874)"><rect x="-32" y="-17" width="64" height="34" rx="17"/><text y="6.5">EXIT</text></g>
+      <path class="you" d="M0-19 13 14 0 7-13 14Z" visibility="hidden"/>
+    </svg>
+  </div>
+
+  <div class="steps">
+    <section id="before" aria-labelledby="h-before">
+      <h2 id="h-before">Before the raid</h2>
+      <article data-cam="537 495 1" data-at="0.05">
+        <h3>Pick the raid</h3>
+        <p>The Briefing ranks the maps by the quests closest to your level. It says why each one made the list and how long it should take.</p>
+        <a class="shot" href="briefing.html"><img loading="lazy" src="img/raids-s.webp" width="1070" height="626" alt="The Briefing suggesting Reserve as the best next raid"><span>More about the Briefing</span></a>
+      </article>
+      <article data-cam="520 590 1.35" data-at="0.05">
+        <h3>Plan the route</h3>
+        <p>One click picks the quests and orders the stops, through bunker doors and up stairs where it needs to. You get a time estimate and a list of what to bring.</p>
+        <a class="shot slim" href="raid-planner.html"><img loading="lazy" src="img/planner-s.webp" width="706" height="984" alt="The plan for Reserve: six quests, a time estimate and the first stops of the route"><span>More about the raid planner</span></a>
+      </article>
+      <article data-cam="690 280 2.3" data-at="0.05">
+        <h3>Build the kit</h3>
+        <p>Take a ready-made kit for the raid you planned, or build your own gun. Click a part on the picture to see what fits, what it changes and the cheapest way to buy it.</p>
+        <a class="shot" href="gear-builder.html"><img loading="lazy" src="img/gear-s.webp" width="1500" height="1292" alt="The gun builder with an M4A1, its parts, price, recoil and ergonomics"><span>More about the gear builder</span></a>
+      </article>
+    </section>
+
+    <section id="during" aria-labelledby="h-during">
+      <h2 id="h-during">In the raid</h2>
+      <article data-cam="480 660 2.2" data-at="0.35">
+        <h3>Find your way out</h3>
+        <p>Take a screenshot in the game and your position appears on the mini-map. The nearest exits are listed with their distance and which way to turn.</p>
+        <a class="shot wide" href="find-your-way.html"><div class="pair"><img loading="lazy" src="img/exits.webp" width="1072" height="800" alt="Exits near you: five exits with arrows and distances in metres"><img loading="lazy" src="img/minimap.webp" width="1512" height="1508" alt="The mini-map on Customs with the player's position and direction"></div><span>More about the map and mini-map</span></a>
+      </article>
+      <article data-cam="370 520 2.2" data-at="0.61">
+        <h3>Price the loot</h3>
+        <p>Press <kbd>Ctrl+Alt+V</kbd> to price everything on screen, or <kbd>Ctrl+Alt+O</kbd> for the item under your cursor.</p>
+        <figure class="loot">
+          <div><img loading="lazy" src="img/loot-off.webp" width="1280" height="1049" alt=""><img class="tags" loading="lazy" src="img/loot-on.webp" width="1280" height="1049" alt="Price tags on an example inventory, coloured by value per slot"></div>
+          <figcaption><button type="button" aria-pressed="true" hidden>Price tags</button><span>Example inventory, with prices from 25 December 2026.</span></figcaption>
+        </figure>
+        <a class="more" href="item-prices.html">More about item prices</a>
+      </article>
+    </section>
+
+    <section id="after" aria-labelledby="h-after">
+      <h2 id="h-after">After the raid</h2>
+      <article data-cam="455 610 1.5" data-at="0.78">
+        <h3>See what's next</h3>
+        <p>Finished quests are picked up from the game's own logs. The quest tree follows the game's loyalty levels and includes the story chapters.</p>
+        <a class="shot" href="quest-tracking.html"><img loading="lazy" src="img/quests-s.webp" width="1000" height="800" alt="Prapor's quests in the quest tree, sorted by loyalty level"><span>More about quest tracking</span></a>
+      </article>
+    </section>
+  </div>
+</div>
+
+<section class="beach" id="download" aria-labelledby="h-get">
+  <div class="in">
+    <div>
+      <h2 id="h-get">Get Exfilmark</h2>
+      <a class="btn" data-dl href="https://github.com/MelonOG/exfilmark/releases/latest">Download for Windows</a>
+      <p class="fine" data-ver>Free, no account needed</p>
+      <p class="fine">Want to check the file first? The <a href="https://github.com/MelonOG/exfilmark/releases/latest">release page</a> lists its SHA-256.</p>
+    </div>
+    <ol>
+      <li>Unzip it into a folder of its own, such as one in Documents.</li>
+      <li>Open <b>Exfilmark.exe</b>. It isn't code-signed, so Windows may warn about an unknown publisher.</li>
+      <li>In the game, set the screen mode to <b>Borderless</b>.</li>
+      <li>Set your level at the top of the Briefing.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="plain" aria-labelledby="h-safe">
+  <h2 id="h-safe">What it does with your game</h2>
+  <ul>
+    <li><b>Reads</b> the game's text logs and the names of your screenshots.</li>
+    <li><b>Looks at the game window</b> only when you press a price or quest-scan key. The picture stays on your PC.</li>
+    <li><b>Never</b> touches the game's memory, injects anything or sends input.</li>
+    <li><b>Uploads nothing about you.</b> It downloads public data from tarkov.dev, GitHub and Steam.</li>
+    <li><b>Is unofficial.</b> Battlestate Games hasn't approved it, so use it at your own discretion.</li>
+  </ul>
+</section>
+
+<section class="plain" aria-labelledby="h-also">
+  <h2 id="h-also">Also in the app</h2>
+  <ul>
+    <li><b>Season planner.</b> Work out your seasonal character's modifiers before you commit.</li>
+    <li><b>Ballistics.</b> Compare every round by penetration, damage and hits to kill.</li>
+    <li><b>Items and Hideout.</b> Everything your quests and hideout upgrades still need.</li>
+    <li><b>Market.</b> Price search, price alerts, trader deals and craft profits.</li>
+    <li><b>Goon tracker.</b> Where players last reported them, and how long ago.</li>
+    <li><b>Three modes.</b> PvP, Season and PvE each keep their own progress.</li>
+  </ul>
+</section>
+</main>
+
+<footer id="credits">
+  <h2>Credits</h2>
+  <ul>
+    <li>Game data, prices and pictures: <a href="https://tarkov.dev">tarkov.dev</a></li>
+    <li>Maps: <a href="https://github.com/the-hideout/tarkov-dev-svg-maps">tarkov.dev SVG maps</a> by Shebuka and contributors, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. The map pictures on this page have routes and markers added, and are shared under the same license.</li>
+    <li>Quest sections and story chapters: worked out from the <a href="https://escapefromtarkov.fandom.com/wiki/Story_chapters">Escape from Tarkov Wiki</a> and <a href="https://tarkov.help/en">tarkov.help</a></li>
+    <li>Season modifiers: Battlestate's announcement, as listed by <a href="https://xpjournal.com">xpjournal.com</a></li>
+  </ul>
+  <p>Escape from Tarkov and its images belong to Battlestate Games. Exfilmark is a free fan project and isn't affiliated with or endorsed by them. <a href="https://github.com/MelonOG/exfilmark">Exfilmark on GitHub</a></p>
+</footer>
+
+</body>
+</html>

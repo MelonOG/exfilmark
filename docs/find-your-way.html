@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find your way out | Exfilmark for Escape from Tarkov</title>
+<meta name="description" content="Take a screenshot in Escape from Tarkov and Exfilmark shows your position on a mini-map and the nearest exits.">
+<meta property="og:title" content="Find your way out | Exfilmark">
+<meta property="og:description" content="Take a screenshot in Escape from Tarkov and Exfilmark shows your position on a mini-map and the nearest exits.">
+<meta property="og:image" content="https://melonog.github.io/exfilmark/img/share.png">
+<meta property="og:url" content="https://melonog.github.io/exfilmark/find-your-way.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d2227">
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
+<style>@view-transition{navigation:auto}</style>
+<link rel="stylesheet" href="kit/kit.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="common.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="index.html"><img src="img/mark.svg" alt="" width="28" height="33">Exfilmark</a>
+  <nav aria-label="Page"><a class="way" href="index.html#before">Before the raid</a><a class="way" href="index.html#during" aria-current="true">In the raid</a><a class="way" href="index.html#after">After the raid</a><a class="get" href="index.html#download">Download</a></nav>
+</header>
+<nav aria-label="Features"><ol class="trail"><li class=past><a href="briefing.html"><i></i><span>Pick the raid</span></a></li><li class=past><a href="raid-planner.html"><i></i><span>Plan the route</span></a></li><li class=past><a href="gear-builder.html"><i></i><span>Build the kit</span></a></li><li><a href="find-your-way.html" aria-current="page"><i><svg viewBox="-16 -16 32 32" aria-hidden="true"><path d="M-9-13 14 0-9 13-4 0Z"/></svg></i><span>Find your way out</span></a></li><li><a href="item-prices.html"><i></i><span>Price the loot</span></a></li><li><a href="quest-tracking.html"><i></i><span>See what's next</span></a></li><li class="exit"><a href="index.html#download"><b>EXIT</b></a></li></ol></nav>
+<main id="main" tabindex="-1">
+<section class="top"><h1>Find your way out</h1><p class="lead">Take a screenshot in the game. Your position appears on the map, and a card lists the nearest exits with their distance and which way to turn.</p><a class="big" data-full href="img/map-page.webp"><img src="img/map-page.webp" width="2400" height="1350" alt="The Map page on Customs with your position, the nearest exits, bosses and a floor switcher" fetchpriority="high"><span>Open the full screenshot</span></a></section>
+<section class="row"><div><h2>Which way is out?</h2><p>The game writes your position into the name of every screenshot. Exfilmark reads that name, so it never touches the game itself.</p><p>The arrows point from where you were facing. Press <kbd>Ctrl+Alt+E</kbd> to see the card again.</p></div><div><img src="img/exits.webp" width="1072" height="800" alt="Exits near you: five exits with arrows and distances in metres" class="small" loading="lazy"></div></section><section class="row"><div><h2>A map in the corner</h2><p>The mini-map opens when a raid starts and closes when it ends. Clicks go straight through it to the game. It shows your planned route and switches floor with you.</p><p>Press <kbd>Ctrl+Alt+N</kbd> to turn it on or off yourself. Unlock it in the settings to move or resize it.</p></div><div><img src="img/minimap.webp" width="1512" height="1508" alt="The mini-map on Customs with the player&#x27;s position and direction" class="small" loading="lazy"></div></section><section class="row"><h2>Make it one click</h2><div><p>Bind the game's screenshot key to a spare mouse button. In Exfilmark's settings, tick the option to delete screenshots after reading their position, so they don't pile up.</p><p>Your marker moves when you take a screenshot, not in between.</p></div></section><section class="row know"><div><h2>On the big map</h2><ul><li><b>Every exit.</b> PMC, shared and scav exits, and transits.</li><li><b>Your quests.</b> The zones of your active quests, marked on the map.</li><li><b>Levels.</b> Switch between floors, or let the map follow the height in your last screenshot.</li><li><b>Bosses.</b> Who can spawn on the map, and how likely it is.</li><li><b>Your own markers.</b> Right-click the map to drop one.</li><li><b>Two monitors.</b> Everything shown over the game appears on the monitor the game is on.</li></ul></div></section>
+<section class="onward" aria-label="Where to next"><div><a class="next" href="item-prices.html">Next: Price the loot</a><a class="btn" data-dl href="https://github.com/MelonOG/exfilmark/releases/latest">Download for Windows</a></div></section>
+</main>
+<footer>
+  <p>Game data and pictures: <a href="https://tarkov.dev">tarkov.dev</a>. Maps: <a href="https://github.com/the-hideout/tarkov-dev-svg-maps">tarkov.dev SVG maps</a> by Shebuka and contributors, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>, with routes and markers added and shared under the same license. <a href="index.html#credits">All credits</a></p>
+  <p>Escape from Tarkov and its images belong to Battlestate Games. Exfilmark is a free fan project and isn't affiliated with or endorsed by them.</p>
+</footer>
+</body>
+</html>
