@@ -1,5 +1,5 @@
 /* Shared by every page: motion state, price tag switch, picture choices, full screenshots, download buttons. */
-import { reducedMotion, onReducedMotion, inView, signal } from './kit/motion-core.js';
+import { reducedMotion, onReducedMotion, inView, signal } from './kit/motion-core.js?v=c8d500fe';
 
 export const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 

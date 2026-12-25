@@ -3,8 +3,8 @@
    Scroll: the camera and the marker follow that route; each article names its spot (data-cam) and how far along it is (data-at).
    Input:  see common.js.
    Reduced motion: the map cuts from spot to spot, with nothing travelling. */
-import { clamp, damp, reducedMotion, onReducedMotion, onScroll } from './kit/motion-core.js';
-import { $, $$ } from './common.js';
+import { clamp, damp, reducedMotion, onReducedMotion, onScroll } from './kit/motion-core.js?v=c8d500fe';
+import { $, $$ } from './common.js?v=c8d500fe';
 
 // ---- the route on the map
 const MAP = { w: 1074, h: 990 };
