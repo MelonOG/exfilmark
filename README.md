@@ -8,7 +8,7 @@
 <p align="center"><b>A free companion overlay for Escape from Tarkov.</b><br>
 Plan your raid, find your exit and check prices without leaving the game.</p>
 
-<p align="center"><a href="https://github.com/firemalone/exfilmark/releases/latest"><b>Download for Windows</b></a></p>
+<p align="center"><a href="https://github.com/MelonOG/exfilmark/releases/latest"><b>Download for Windows</b></a></p>
 
 ## What it is
 
@@ -43,7 +43,7 @@ Themes, live backgrounds, hotkeys and overlay sizes can all be changed.
 
 ## Install
 
-1. Download `Exfilmark-…-windows.zip` from the [latest release](https://github.com/firemalone/exfilmark/releases/latest).
+1. Download `Exfilmark-…-windows.zip` from the [latest release](https://github.com/MelonOG/exfilmark/releases/latest).
 2. Unzip it into a folder of its own, such as one inside Documents, and open `Exfilmark.exe`.
 3. In the game, set **Settings → Graphics → Screen mode** to **Borderless**, so the overlay can show on top.
 4. Set your level at the top of the Briefing.
